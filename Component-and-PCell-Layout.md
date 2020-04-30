@@ -44,7 +44,7 @@ Details on the PinRec Path pin shape:
 
 5. ELECTRICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
  * A Box shape (only) identifying the pin. Do not use a Path for this.  The Box is used to identify it as an electrical pin.
- * A Text shape, with the name of the pin.  It must be located inside the Box shape.  The pins are exported in the netlist by alphabetical order.  The pin order must match in the Lumerical Compact Model Library (CML).
+ * A Text shape, with the name of the pin.  It must be located inside the Box shape.  The pins are exported in the netlist by alphabetical order, or they can be explicitly numbered (01_xxx, 02_xxx, .... NN_xxx) to match the Lumerical Compact Model Library (CML).
 
 6. OPTICAL IO PINS - Optical fibre target layer - FbrTgt.  We need:
  * A Polygon shape (only) identifying the pin. The Polygon on the FbrTgt layer is used to identify it as an optical pin, and is typically a circle representing the size of the optical beam.
