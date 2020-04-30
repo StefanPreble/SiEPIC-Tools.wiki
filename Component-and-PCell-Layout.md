@@ -39,7 +39,7 @@ Details on the PinRec Path pin shape:
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec8.png)
 
 *  The pins are exported in the netlist in alphabetical order. The pin order **must** match the port order in the Lumerical Compact Model Library (CML). If you cannot achieve this with alphabetical ordering alone, then you can enforce explicit ordering by adding a number to the beginning of the pin names, as follows:  01_xxx, 02_xxx, .... NN_xxx. Note that all pins must be numbered (including electrical) in order for explicit ordering to work.
-![Port order in Lumerical INTERCONNECT](https://www.dropbox.com/s/qw3z8krof01qhup/pin_order.png?dl=0)
+![Port order in Lumerical INTERCONNECT](https://user-images.githubusercontent.com/21271928/80663190-4d34fb00-8a61-11ea-986f-d0f143f76f82.png)
 
 
 5. ELECTRICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
